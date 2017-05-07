@@ -1,0 +1,1 @@
+All Documentation is found in the [DOKU WIKI](https://github.com/Ghoust-game/docs/wiki)
